@@ -1,0 +1,15 @@
+{
+  "python.linting.enabled": false,
+  "python.analysis.autoImportCompletions": false,
+  "python.analysis.indexing": false,
+  "[python]": {
+    "editor.defaultFormatter": null,
+    "editor.formatOnSave": false
+  },
+  "eslint.run": "onSave",
+  "eslint.autoFixOnSave": false,
+  "git.postCommitCommand": "push",
+  "git.ignoreLimitWarning": true,
+  "files.autoSave": "off",
+  "editor.codeActionsOnSave": {}
+}
